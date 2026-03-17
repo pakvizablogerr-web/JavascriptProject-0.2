@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Booking - Booked Rooms</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <img src="https://fsx1.itstep.org/api/v1/files/KI8ivg78U08nXDGDQ-O_18P1-0F49u4b" alt="logo" class="nav-logo"/>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="booked.html" class="active">Booked Rooms</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-content">
+
+    <div class="filter-btns" id="cityBtns">
+      <button class="filter-btn active">All</button>
+    </div>
+
+    <table id="bookingsTable">
+      <thead>
+        <tr>
+          <th>Hotel</th>
+          <th>Room</th>
+          <th>Customer</th>
+          <th>Status</th>
+          <th>Check in</th>
+          <th>Check out</th>
+          <th>Total Price</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="bookingsTbody">
+        <tr><td colspan="8">Loading...</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+  
+  <script src="nav.js"></script>
+  <script src="booked.js"></script>
+</body>
+</html>

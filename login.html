@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <img src="https://fsx1.itstep.org/api/v1/files/KI8ivg78U08nXDGDQ-O_18P1-0F49u4b" alt="logo" class="nav-logo"/>
+      <button class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="booked.html">Booked Rooms</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="auth-wrapper">
+    <div class="auth-box">
+      <h2>Login</h2>
+
+      <div class="auth-field">
+        <label>Phone Number</label>
+        <input type="text" id="phone" placeholder="Phone number"/>
+      </div>
+      <div class="auth-field">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Password"/>
+      </div>
+
+      <p id="errorMsg" class="error-msg"></p>
+
+      <button id="loginBtn" class="btn-teal" style="width:100%">LOGIN</button>
+
+      <p class="auth-switch">Don't have an account? <a href="register.html">Register</a></p>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+  <script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Room Detail</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <img src="https://fsx1.itstep.org/api/v1/files/KI8ivg78U08nXDGDQ-O_18P1-0F49u4b" alt="logo" class="nav-logo"/>
+      <button class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html" class="active">Rooms</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="booked.html">Booked Rooms</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="detail-page">
+
+    <div class="detail-left">
+
+      <div class="slider" id="slider">
+        <img id="sliderImg" src="" alt="Room"/>
+        <button class="slider-prev" id="sliderPrev">&#8249;</button>
+        <button class="slider-next" id="sliderNext">&#8250;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+
+      <div class="detail-sections">
+        <div class="detail-section-header">
+          <div class="section-line-small"></div>
+          <h3>Room Details</h3>
+          <div class="section-line-small"></div>
+        </div>
+
+        <h4 class="table-overview-title">Table overview</h4>
+        <table class="features-table">
+          <tr>
+            <td>✔ Double Bed</td>
+            <td>✔ Free Internet</td>
+            <td>✔ Free Newspaper</td>
+          </tr>
+          <tr>
+            <td>✔ 60 square meter</td>
+            <td>✔ Beach view</td>
+            <td>✔ 2 persons</td>
+          </tr>
+          <tr>
+            <td>✔ Double Bed</td>
+            <td>✔ Free Internet</td>
+            <td>✔ Breakfast included</td>
+          </tr>
+          <tr>
+            <td>✔ Private Balcony</td>
+            <td>✔ Flat Screen TV</td>
+            <td>✔ Jacuzzi</td>
+          </tr>
+        </table>
+
+        <p class="detail-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nibh, cursus id euismod non, scelerisque nec nibh. Nam semper, ligula a rhoncus fermentum, libero lacus vulputate felis, id auctor mauris urna quis diam.</p>
+      </div>
+    </div>
+
+    <div class="detail-right">
+      <div class="reservation-box">
+        <div class="reservation-title">
+          <div class="section-line-small"></div>
+          <h3>Reservation</h3>
+          <div class="section-line-small"></div>
+        </div>
+
+        <div class="reservation-room-info">
+          <span id="detailRoomName">Room Name</span>
+          <span class="res-price"><span id="detailPrice">0</span>,- <small>a night</small></span>
+        </div>
+
+        <div class="res-field">
+          <label>Check-in</label>
+          <input type="date" id="checkIn" placeholder="Check-in"/>
+        </div>
+        <div class="res-field">
+          <label>Check-out</label>
+          <input type="date" id="checkOut" placeholder="Check-out"/>
+        </div>
+        <div class="res-field">
+          <label>Customer Name</label>
+          <input type="text" id="guestName" placeholder="Please enter your name"/>
+        </div>
+        <div class="res-field">
+          <label>Customer Tel:Phone</label>
+          <input type="text" id="guestPhone" placeholder="Please enter your phone number"/>
+        </div>
+
+        <button class="btn-book-now-detail" id="bookBtn">BOOK NOW</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="roomDetail.js"></script>
+  <script src="nav.js"></script>
+</body>
+</html>
